@@ -1,5 +1,8 @@
 # Micro-interactie voor de mobile nav
 
+## code/design review
+Bij de code/design review had ik nog niet geen schets en geen code. Ik heb op die dag en schets gemaakt en hier feedback op gekregen. De feefback die ik kreeg was dat ik mijn pagina's niet genummerd had en wat heb omschreven wat er gebeurt. dit heb ik toen er bij getekend en heb mijn website precies zo gemaakt als de schets liet zien.
+
 ## Gebruiker
 De website word niet alleen bezocht door mensen op desktop, maar ook door mensen op mobile. Zo ik heb er voor gekozen om een menu/burger icon te maken om een mobile navigatie te maken. 
 
