@@ -1,4 +1,4 @@
-## Micro-interactie voor de mobile nav
+# Micro-interactie voor de mobile nav
 
 ## Gebruiker
 De website word niet alleen bezocht door mensen op desktop, maar ook door mensen op mobile. Zo ik heb er voor gekozen om een menu/burger icon te maken om een mobile navigatie te maken. 
